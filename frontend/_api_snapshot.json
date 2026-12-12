@@ -1,0 +1,2894 @@
+{
+ "/api/health": {
+  "status": "ok",
+  "service": "inspectiq-api",
+  "version": "1.0.0",
+  "models_available": 3,
+  "active_model": "yolov11m_baseline",
+  "runtime": "onnxruntime-cpu",
+  "cache": [],
+  "database": "sqlite",
+  "timestamp": 1797053253.6696558
+ },
+ "/api/capabilities": {
+  "image_inspection": {
+   "available": true
+  },
+  "video_inspection": {
+   "available": true,
+   "formats": [
+    "mp4",
+    "avi",
+    "mov",
+    "mkv"
+   ],
+   "max_bytes": 62914560,
+   "sampling": "configurable frames/second, capped at 48 frames"
+  },
+  "camera_inspection": {
+   "available": false,
+   "status": "coming_soon",
+   "reason": "Local capture is not implemented or tested yet."
+  },
+  "cctv": {
+   "available": false,
+   "status": "future"
+  },
+  "rtsp": {
+   "available": false,
+   "status": "future"
+  },
+  "kafka": {
+   "available": false,
+   "status": "future"
+  }
+ },
+ "/api/models": {
+  "models": [
+   {
+    "id": "yolov11m_baseline",
+    "name": "YOLO11 Medium",
+    "architecture": "YOLO11m",
+    "version": "1.0.0",
+    "checkpoint_path": "artifacts\\checkpoints\\yolov11m_baseline_best.pt",
+    "onnx_path": "artifacts\\models\\yolov11m_baseline.onnx",
+    "checkpoint_size_mb": 38.603,
+    "onnx_size_mb": 76.534,
+    "supported_industry": "Steel manufacturing",
+    "classes": [
+     "crazing",
+     "inclusion",
+     "patches",
+     "pitted_surface",
+     "rolled-in_scale",
+     "scratches"
+    ],
+    "confidence_threshold": 0.175,
+    "metrics": {
+     "precision": 0.693233,
+     "recall": 0.761983,
+     "f1": 0.725984,
+     "map50": 0.760008,
+     "map50_95": 0.407189,
+     "false_negative_rate": 0.238017,
+     "split": "test",
+     "image_count": 269,
+     "per_class": {
+      "crazing": {
+       "tp": 36,
+       "fp": 46,
+       "fn": 54,
+       "precision": 0.439024,
+       "recall": 0.4,
+       "f1": 0.418605,
+       "false_negative_rate": 0.6,
+       "mean_confidence_tp": 0.325951
+      },
+      "inclusion": {
+       "tp": 95,
+       "fp": 51,
+       "fn": 17,
+       "precision": 0.650685,
+       "recall": 0.848214,
+       "f1": 0.736434,
+       "false_negative_rate": 0.151786,
+       "mean_confidence_tp": 0.610715
+      },
+      "patches": {
+       "tp": 127,
+       "fp": 33,
+       "fn": 8,
+       "precision": 0.79375,
+       "recall": 0.940741,
+       "f1": 0.861017,
+       "false_negative_rate": 0.059259,
+       "mean_confidence_tp": 0.691504
+      },
+      "pitted_surface": {
+       "tp": 73,
+       "fp": 10,
+       "fn": 17,
+       "precision": 0.879518,
+       "recall": 0.811111,
+       "f1": 0.843931,
+       "false_negative_rate": 0.188889,
+       "mean_confidence_tp": 0.640477
+      },
+      "rolled-in_scale": {
+       "tp": 63,
+       "fp": 49,
+       "fn": 42,
+       "precision": 0.5625,
+       "recall": 0.6,
+       "f1": 0.580645,
+       "false_negative_rate": 0.4,
+       "mean_confidence_tp": 0.434826
+      },
+      "scratches": {
+       "tp": 67,
+       "fp": 15,
+       "fn": 6,
+       "precision": 0.817073,
+       "recall": 0.917808,
+       "f1": 0.864516,
+       "false_negative_rate": 0.082192,
+       "mean_confidence_tp": 0.656729
+      }
+     },
+     "per_class_map50_95": {
+      "crazing": 0.130905,
+      "inclusion": 0.459821,
+      "patches": 0.6318,
+      "pitted_surface": 0.541515,
+      "rolled-in_scale": 0.237718,
+      "scratches": 0.441378
+     }
+    },
+    "validation": {
+     "precision": 0.709821,
+     "recall": 0.766881,
+     "f2": 0.754747,
+     "split": "validation",
+     "image_count": 271
+    },
+    "training": {
+     "dataset": "NEU-DET (Colab T4)",
+     "epochs": 20,
+     "input_size": 256,
+     "pretrained": true
+    },
+    "evaluation": {
+     "test_metrics_path": "results\\evaluation\\yolov11m_baseline_test\\yolov11m_baseline_test_metrics.json",
+     "calibration_path": "results\\evaluation\\yolov11m_baseline\\yolov11m_baseline_calibration.json"
+    },
+    "registered_at": "2026-12-11T10:04:16.816564+00:00",
+    "status": "available",
+    "is_champion": true,
+    "is_active": true,
+    "sha256": "73ffc453ad921a4cf0aa9f27f3d6d4ca594179ed775d71459641557b1ff74e1d",
+    "onnx_sha256": "5ff8162c8b352342ff9e8f8acc9d005621172703519a2f0366fee53d0243097b",
+    "imgsz": 256,
+    "params_m": 20.03,
+    "latency": {
+     "p50_ms": null,
+     "p95_ms": null,
+     "fps": null,
+     "source": null
+    },
+    "available": true,
+    "checkpoint_available": true,
+    "onnx_available": true
+   },
+   {
+    "id": "yolov11n_baseline",
+    "name": "YOLO11 Nano",
+    "architecture": "YOLO11n",
+    "version": "1.0.0",
+    "checkpoint_path": "artifacts\\checkpoints\\yolov11n_baseline_best.pt",
+    "onnx_path": "artifacts\\models\\yolov11n_baseline.onnx",
+    "checkpoint_size_mb": 5.179,
+    "onnx_size_mb": 9.944,
+    "supported_industry": "Steel manufacturing",
+    "classes": [
+     "crazing",
+     "inclusion",
+     "patches",
+     "pitted_surface",
+     "rolled-in_scale",
+     "scratches"
+    ],
+    "confidence_threshold": 0.15,
+    "metrics": {
+     "precision": 0.706897,
+     "recall": 0.745455,
+     "f1": 0.725664,
+     "map50": 0.744672,
+     "map50_95": 0.407646,
+     "false_negative_rate": 0.254545,
+     "split": "test",
+     "image_count": 269,
+     "per_class": {
+      "crazing": {
+       "tp": 30,
+       "fp": 29,
+       "fn": 60,
+       "precision": 0.508475,
+       "recall": 0.333333,
+       "f1": 0.402685,
+       "false_negative_rate": 0.666667,
+       "mean_confidence_tp": 0.287233
+      },
+      "inclusion": {
+       "tp": 90,
+       "fp": 49,
+       "fn": 22,
+       "precision": 0.647482,
+       "recall": 0.803571,
+       "f1": 0.717131,
+       "false_negative_rate": 0.196429,
+       "mean_confidence_tp": 0.63808
+      },
+      "patches": {
+       "tp": 126,
+       "fp": 38,
+       "fn": 9,
+       "precision": 0.768293,
+       "recall": 0.933333,
+       "f1": 0.842809,
+       "false_negative_rate": 0.066667,
+       "mean_confidence_tp": 0.723655
+      },
+      "pitted_surface": {
+       "tp": 77,
+       "fp": 6,
+       "fn": 13,
+       "precision": 0.927711,
+       "recall": 0.855556,
+       "f1": 0.890173,
+       "false_negative_rate": 0.144444,
+       "mean_confidence_tp": 0.706741
+      },
+      "rolled-in_scale": {
+       "tp": 62,
+       "fp": 42,
+       "fn": 43,
+       "precision": 0.596154,
+       "recall": 0.590476,
+       "f1": 0.593301,
+       "false_negative_rate": 0.409524,
+       "mean_confidence_tp": 0.465542
+      },
+      "scratches": {
+       "tp": 66,
+       "fp": 23,
+       "fn": 7,
+       "precision": 0.741573,
+       "recall": 0.90411,
+       "f1": 0.814815,
+       "false_negative_rate": 0.09589,
+       "mean_confidence_tp": 0.664892
+      }
+     },
+     "per_class_map50_95": {
+      "crazing": 0.104742,
+      "inclusion": 0.464676,
+      "patches": 0.611045,
+      "pitted_surface": 0.558275,
+      "rolled-in_scale": 0.262904,
+      "scratches": 0.444234
+     }
+    },
+    "validation": {
+     "precision": 0.704718,
+     "recall": 0.744373,
+     "f2": 0.736089,
+     "split": "validation",
+     "image_count": 271
+    },
+    "training": {
+     "dataset": "NEU-DET (Colab T4)",
+     "epochs": 20,
+     "input_size": 256,
+     "pretrained": true
+    },
+    "evaluation": {
+     "test_metrics_path": "results\\evaluation\\yolov11n_baseline_test\\yolov11n_baseline_test_metrics.json",
+     "calibration_path": "results\\evaluation\\yolov11n_baseline\\yolov11n_baseline_calibration.from-results-zip-19abfd91.json"
+    },
+    "registered_at": "2026-12-11T09:55:30.636205+00:00",
+    "status": "available",
+    "is_champion": false,
+    "is_active": false,
+    "sha256": "100de29dda5875c3f8f6816b7eca075276f29093c0ffee5df8609f952b62eae7",
+    "onnx_sha256": "853aaf676665737bb757bc34e464c7f3e57dfe13fdc20972dbf4c757efa150d1",
+    "imgsz": 256,
+    "params_m": 2.58,
+    "latency": {
+     "p50_ms": 15.047,
+     "p95_ms": 16.263,
+     "fps": 66.46,
+     "source": "measured"
+    },
+    "available": true,
+    "checkpoint_available": true,
+    "onnx_available": true
+   },
+   {
+    "id": "yolov11s_baseline",
+    "name": "YOLO11 Small",
+    "architecture": "YOLO11s",
+    "version": "1.0.0",
+    "checkpoint_path": "artifacts\\checkpoints\\yolov11s_baseline_best.pt",
+    "onnx_path": "artifacts\\models\\yolov11s_baseline.onnx",
+    "checkpoint_size_mb": 18.251,
+    "onnx_size_mb": 36.006,
+    "supported_industry": "Steel manufacturing",
+    "classes": [
+     "crazing",
+     "inclusion",
+     "patches",
+     "pitted_surface",
+     "rolled-in_scale",
+     "scratches"
+    ],
+    "confidence_threshold": 0.175,
+    "metrics": {
+     "precision": 0.697819,
+     "recall": 0.740496,
+     "f1": 0.718524,
+     "map50": 0.756878,
+     "map50_95": 0.409444,
+     "false_negative_rate": 0.259504,
+     "split": "test",
+     "image_count": 269,
+     "per_class": {
+      "crazing": {
+       "tp": 27,
+       "fp": 46,
+       "fn": 63,
+       "precision": 0.369863,
+       "recall": 0.3,
+       "f1": 0.331288,
+       "false_negative_rate": 0.7,
+       "mean_confidence_tp": 0.384684
+      },
+      "inclusion": {
+       "tp": 90,
+       "fp": 47,
+       "fn": 22,
+       "precision": 0.656934,
+       "recall": 0.803571,
+       "f1": 0.722892,
+       "false_negative_rate": 0.196429,
+       "mean_confidence_tp": 0.659831
+      },
+      "patches": {
+       "tp": 126,
+       "fp": 29,
+       "fn": 9,
+       "precision": 0.812903,
+       "recall": 0.933333,
+       "f1": 0.868966,
+       "false_negative_rate": 0.066667,
+       "mean_confidence_tp": 0.683733
+      },
+      "pitted_surface": {
+       "tp": 77,
+       "fp": 10,
+       "fn": 13,
+       "precision": 0.885057,
+       "recall": 0.855556,
+       "f1": 0.870056,
+       "false_negative_rate": 0.144444,
+       "mean_confidence_tp": 0.69041
+      },
+      "rolled-in_scale": {
+       "tp": 62,
+       "fp": 46,
+       "fn": 43,
+       "precision": 0.574074,
+       "recall": 0.590476,
+       "f1": 0.58216,
+       "false_negative_rate": 0.409524,
+       "mean_confidence_tp": 0.449007
+      },
+      "scratches": {
+       "tp": 66,
+       "fp": 16,
+       "fn": 7,
+       "precision": 0.804878,
+       "recall": 0.90411,
+       "f1": 0.851613,
+       "false_negative_rate": 0.09589,
+       "mean_confidence_tp": 0.67943
+      }
+     },
+     "per_class_map50_95": {
+      "crazing": 0.119833,
+      "inclusion": 0.479092,
+      "patches": 0.626401,
+      "pitted_surface": 0.560754,
+      "rolled-in_scale": 0.260394,
+      "scratches": 0.410187
+     }
+    },
+    "validation": {
+     "precision": 0.740157,
+     "recall": 0.755627,
+     "f2": 0.752481,
+     "split": "validation",
+     "image_count": 271
+    },
+    "training": {
+     "dataset": "NEU-DET (Colab T4)",
+     "epochs": 20,
+     "input_size": 256,
+     "pretrained": true
+    },
+    "evaluation": {
+     "test_metrics_path": "results\\evaluation\\yolov11s_baseline_test\\yolov11s_baseline_test_metrics.json",
+     "calibration_path": "results\\evaluation\\yolov11s_baseline\\yolov11s_baseline_calibration.json"
+    },
+    "registered_at": "2026-12-11T09:56:01.109664+00:00",
+    "status": "available",
+    "is_champion": false,
+    "is_active": false,
+    "sha256": "e985d1b9434903089700e90460b16afd6b6e5f3b3f809a5cdf66040798984bf9",
+    "onnx_sha256": "781459d047bdcd58f0bc3fb5387ba6b3dffd8019b6f24ce31c3ecec2ee87484b",
+    "imgsz": 256,
+    "params_m": 9.41,
+    "latency": {
+     "p50_ms": null,
+     "p95_ms": null,
+     "fps": null,
+     "source": null
+    },
+    "available": true,
+    "checkpoint_available": true,
+    "onnx_available": true
+   }
+  ],
+  "active_model": "yolov11m_baseline",
+  "champion": "yolov11m_baseline",
+  "service": {
+   "name": "InspectIQ Industrial Visual Quality Assurance",
+   "version": "1.0.0",
+   "generated_at": "2026-12-12T05:27:33.718783+00:00",
+   "dataset": {
+    "name": "NEU-DET",
+    "classes": 6,
+    "images": 1800
+   },
+   "champion": "yolov11m_baseline",
+   "active_model": "yolov11m_baseline",
+   "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+   ],
+   "policy": "Provisional human-review gate; configurable via config/decision_rules.yaml"
+  }
+ },
+ "/api/models/active": {
+  "id": "yolov11m_baseline",
+  "name": "YOLO11 Medium",
+  "architecture": "YOLO11m",
+  "version": "1.0.0",
+  "checkpoint_path": "artifacts\\checkpoints\\yolov11m_baseline_best.pt",
+  "onnx_path": "artifacts\\models\\yolov11m_baseline.onnx",
+  "checkpoint_size_mb": 38.603,
+  "onnx_size_mb": 76.534,
+  "supported_industry": "Steel manufacturing",
+  "classes": [
+   "crazing",
+   "inclusion",
+   "patches",
+   "pitted_surface",
+   "rolled-in_scale",
+   "scratches"
+  ],
+  "confidence_threshold": 0.175,
+  "metrics": {
+   "precision": 0.693233,
+   "recall": 0.761983,
+   "f1": 0.725984,
+   "map50": 0.760008,
+   "map50_95": 0.407189,
+   "false_negative_rate": 0.238017,
+   "split": "test",
+   "image_count": 269,
+   "per_class": {
+    "crazing": {
+     "tp": 36,
+     "fp": 46,
+     "fn": 54,
+     "precision": 0.439024,
+     "recall": 0.4,
+     "f1": 0.418605,
+     "false_negative_rate": 0.6,
+     "mean_confidence_tp": 0.325951
+    },
+    "inclusion": {
+     "tp": 95,
+     "fp": 51,
+     "fn": 17,
+     "precision": 0.650685,
+     "recall": 0.848214,
+     "f1": 0.736434,
+     "false_negative_rate": 0.151786,
+     "mean_confidence_tp": 0.610715
+    },
+    "patches": {
+     "tp": 127,
+     "fp": 33,
+     "fn": 8,
+     "precision": 0.79375,
+     "recall": 0.940741,
+     "f1": 0.861017,
+     "false_negative_rate": 0.059259,
+     "mean_confidence_tp": 0.691504
+    },
+    "pitted_surface": {
+     "tp": 73,
+     "fp": 10,
+     "fn": 17,
+     "precision": 0.879518,
+     "recall": 0.811111,
+     "f1": 0.843931,
+     "false_negative_rate": 0.188889,
+     "mean_confidence_tp": 0.640477
+    },
+    "rolled-in_scale": {
+     "tp": 63,
+     "fp": 49,
+     "fn": 42,
+     "precision": 0.5625,
+     "recall": 0.6,
+     "f1": 0.580645,
+     "false_negative_rate": 0.4,
+     "mean_confidence_tp": 0.434826
+    },
+    "scratches": {
+     "tp": 67,
+     "fp": 15,
+     "fn": 6,
+     "precision": 0.817073,
+     "recall": 0.917808,
+     "f1": 0.864516,
+     "false_negative_rate": 0.082192,
+     "mean_confidence_tp": 0.656729
+    }
+   },
+   "per_class_map50_95": {
+    "crazing": 0.130905,
+    "inclusion": 0.459821,
+    "patches": 0.6318,
+    "pitted_surface": 0.541515,
+    "rolled-in_scale": 0.237718,
+    "scratches": 0.441378
+   }
+  },
+  "validation": {
+   "precision": 0.709821,
+   "recall": 0.766881,
+   "f2": 0.754747,
+   "split": "validation",
+   "image_count": 271
+  },
+  "training": {
+   "dataset": "NEU-DET (Colab T4)",
+   "epochs": 20,
+   "input_size": 256,
+   "pretrained": true
+  },
+  "evaluation": {
+   "test_metrics_path": "results\\evaluation\\yolov11m_baseline_test\\yolov11m_baseline_test_metrics.json",
+   "calibration_path": "results\\evaluation\\yolov11m_baseline\\yolov11m_baseline_calibration.json"
+  },
+  "registered_at": "2026-12-11T10:04:16.816564+00:00",
+  "status": "available",
+  "is_champion": true,
+  "is_active": true,
+  "sha256": "73ffc453ad921a4cf0aa9f27f3d6d4ca594179ed775d71459641557b1ff74e1d",
+  "onnx_sha256": "5ff8162c8b352342ff9e8f8acc9d005621172703519a2f0366fee53d0243097b",
+  "imgsz": 256,
+  "params_m": 20.03,
+  "latency": {
+   "p50_ms": null,
+   "p95_ms": null,
+   "fps": null,
+   "source": null
+  },
+  "available": true,
+  "checkpoint_available": true,
+  "onnx_available": true
+ },
+ "/api/classes": {
+  "classes": [
+   "crazing",
+   "inclusion",
+   "patches",
+   "pitted_surface",
+   "rolled-in_scale",
+   "scratches"
+  ]
+ },
+ "/api/inspections?limit=50": {
+  "items": [
+   {
+    "id": "INS-20261212-16B2D2B5",
+    "created_at": "2026-12-12T04:55:53.523180+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-16B2D2B5_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-16B2D2B5_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "At least one detection is close to the operating threshold; the model is uncertain.",
+     "Uncertain detections require a human decision."
+    ],
+    "defects": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "confidence": 0.19455,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "uncertain": true,
+      "area_ratio": 0.437998
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "class_id": 0,
+      "confidence": 0.19455,
+      "x": 0.015722,
+      "y": 0.488603,
+      "width": 0.984278,
+      "height": 0.444994,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "pixel_box": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "area_ratio": 0.437998,
+      "uncertain": true
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 141.42,
+    "inference_ms": 139.26,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "COMPLETED",
+    "final_decision": "REJECT",
+    "reviewer": "QA engineer",
+    "review_notes": "Confirmed crazing with a certified visual standard.",
+    "reviewed_at": "2026-12-12T04:55:53.708998+00:00",
+    "image_url": "/inspection-media/INS-20261212-16B2D2B5_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-16B2D2B5_annotated.jpg",
+    "video_url": null
+   },
+   {
+    "id": "INS-20261212-1F040E04",
+    "created_at": "2026-12-12T04:55:42.070145+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-1F040E04_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-1F040E04_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "At least one detection is close to the operating threshold; the model is uncertain.",
+     "Uncertain detections require a human decision."
+    ],
+    "defects": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "confidence": 0.19455,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "uncertain": true,
+      "area_ratio": 0.437998
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "class_id": 0,
+      "confidence": 0.19455,
+      "x": 0.015722,
+      "y": 0.488603,
+      "width": 0.984278,
+      "height": 0.444994,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "pixel_box": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "area_ratio": 0.437998,
+      "uncertain": true
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 159.01,
+    "inference_ms": 130.42,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "COMPLETED",
+    "final_decision": "REJECT",
+    "reviewer": "QA engineer",
+    "review_notes": "Confirmed crazing with a certified visual standard.",
+    "reviewed_at": "2026-12-12T04:55:42.276668+00:00",
+    "image_url": "/inspection-media/INS-20261212-1F040E04_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-1F040E04_annotated.jpg",
+    "video_url": null
+   },
+   {
+    "id": "VID-20261212-8334D093",
+    "created_at": "2026-12-12T04:55:16.708460+00:00",
+    "source_type": "video",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 video sampled",
+    "original_filename": "synthetic-line_mp4",
+    "image_path": "artifacts\\inspections\\VID-20261212-8334D093_original.jpg",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-8334D093_annotated.jpg",
+    "image_width": 320,
+    "image_height": 320,
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "Aggregate of 6 sampled frames; worst-case decision retained."
+    ],
+    "defects": [
+     {
+      "class": "inclusion",
+      "confidence": 0.28489,
+      "bbox": [
+       63.1,
+       69.1,
+       249.1,
+       177.0
+      ],
+      "severity": "medium",
+      "uncertain": false,
+      "area_ratio": 0.19607
+     },
+     {
+      "class": "inclusion",
+      "confidence": 0.28339,
+      "bbox": [
+       63.1,
+       69.5,
+       249.8,
+       176.9
+      ],
+      "severity": "medium",
+      "uncertain": false,
+      "area_ratio": 0.195907
+     },
+     {
+      "class": "inclusion",
+      "confidence": 0.27474,
+      "bbox": [
+       62.5,
+       69.0,
+       249.0,
+       176.9
+      ],
+      "severity": "medium",
+      "uncertain": false,
+      "area_ratio": 0.196542
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "inclusion",
+      "class_id": 1,
+      "confidence": 0.28489,
+      "x": 0.197202,
+      "y": 0.215935,
+      "width": 0.581294,
+      "height": 0.3373,
+      "bbox": [
+       63.1,
+       69.1,
+       249.1,
+       177.0
+      ],
+      "pixel_box": [
+       63.1,
+       69.1,
+       249.1,
+       177.0
+      ],
+      "severity": "medium",
+      "area_ratio": 0.19607,
+      "uncertain": false
+     },
+     {
+      "id": "det-001",
+      "class": "inclusion",
+      "class_id": 1,
+      "confidence": 0.28339,
+      "x": 0.197269,
+      "y": 0.217032,
+      "width": 0.583223,
+      "height": 0.335904,
+      "bbox": [
+       63.1,
+       69.5,
+       249.8,
+       176.9
+      ],
+      "pixel_box": [
+       63.1,
+       69.5,
+       249.8,
+       176.9
+      ],
+      "severity": "medium",
+      "area_ratio": 0.195907,
+      "uncertain": false
+     },
+     {
+      "id": "det-001",
+      "class": "inclusion",
+      "class_id": 1,
+      "confidence": 0.27474,
+      "x": 0.19532,
+      "y": 0.215723,
+      "width": 0.582931,
+      "height": 0.337162,
+      "bbox": [
+       62.5,
+       69.0,
+       249.0,
+       176.9
+      ],
+      "pixel_box": [
+       62.5,
+       69.0,
+       249.0,
+       176.9
+      ],
+      "severity": "medium",
+      "area_ratio": 0.196542,
+      "uncertain": false
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 1229.1,
+    "inference_ms": 104.73,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": "artifacts\\inspections\\VID-20261212-8334D093_video.mp4",
+    "video_summary": {
+     "source_fps": 10.0,
+     "duration_s": 3.0,
+     "source_frames": 30,
+     "sampled_frames": 6,
+     "sample_fps": 2.0,
+     "max_frames": 12,
+     "timeline": [
+      {
+       "frame": 0,
+       "timestamp_s": 0.0,
+       "decision": "MANUAL_REVIEW",
+       "severity": "medium",
+       "defects": 1,
+       "top_confidence": 0.28489,
+       "inference_ms": 102.52
+      },
+      {
+       "frame": 5,
+       "timestamp_s": 0.5,
+       "decision": "PASS",
+       "severity": "none",
+       "defects": 0,
+       "top_confidence": null,
+       "inference_ms": 135.63
+      },
+      {
+       "frame": 10,
+       "timestamp_s": 1.0,
+       "decision": "MANUAL_REVIEW",
+       "severity": "medium",
+       "defects": 1,
+       "top_confidence": 0.28339,
+       "inference_ms": 111.17
+      },
+      {
+       "frame": 15,
+       "timestamp_s": 1.5,
+       "decision": "PASS",
+       "severity": "none",
+       "defects": 0,
+       "top_confidence": null,
+       "inference_ms": 106.87
+      },
+      {
+       "frame": 20,
+       "timestamp_s": 2.0,
+       "decision": "MANUAL_REVIEW",
+       "severity": "medium",
+       "defects": 1,
+       "top_confidence": 0.27474,
+       "inference_ms": 86.89
+      },
+      {
+       "frame": 25,
+       "timestamp_s": 2.5,
+       "decision": "PASS",
+       "severity": "none",
+       "defects": 0,
+       "top_confidence": null,
+       "inference_ms": 85.28
+      }
+     ],
+     "reject_frames": 0,
+     "review_frames": 3,
+     "pass_frames": 3
+    },
+    "review_status": "PENDING",
+    "final_decision": null,
+    "reviewer": null,
+    "review_notes": null,
+    "reviewed_at": null,
+    "image_url": "/inspection-media/VID-20261212-8334D093_original.jpg",
+    "annotated_url": "/inspection-media/VID-20261212-8334D093_annotated.jpg",
+    "video_url": "/inspection-media/VID-20261212-8334D093_video.mp4"
+   },
+   {
+    "id": "VID-20261212-44E7CA3B",
+    "created_at": "2026-12-12T04:46:04.921807+00:00",
+    "source_type": "video",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 video sampled",
+    "original_filename": "synthetic-line_mp4",
+    "image_path": "artifacts\\inspections\\VID-20261212-44E7CA3B_original.jpg",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-44E7CA3B_annotated.jpg",
+    "image_width": 320,
+    "image_height": 320,
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "Aggregate of 6 sampled frames; worst-case decision retained."
+    ],
+    "defects": [
+     {
+      "class": "inclusion",
+      "confidence": 0.28489,
+      "bbox": [
+       63.1,
+       69.1,
+       249.1,
+       177.0
+      ],
+      "severity": "medium",
+      "uncertain": false,
+      "area_ratio": 0.19607
+     },
+     {
+      "class": "inclusion",
+      "confidence": 0.28339,
+      "bbox": [
+       63.1,
+       69.5,
+       249.8,
+       176.9
+      ],
+      "severity": "medium",
+      "uncertain": false,
+      "area_ratio": 0.195907
+     },
+     {
+      "class": "inclusion",
+      "confidence": 0.27474,
+      "bbox": [
+       62.5,
+       69.0,
+       249.0,
+       176.9
+      ],
+      "severity": "medium",
+      "uncertain": false,
+      "area_ratio": 0.196542
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "inclusion",
+      "class_id": 1,
+      "confidence": 0.28489,
+      "x": 0.197202,
+      "y": 0.215935,
+      "width": 0.581294,
+      "height": 0.3373,
+      "bbox": [
+       63.1,
+       69.1,
+       249.1,
+       177.0
+      ],
+      "pixel_box": [
+       63.1,
+       69.1,
+       249.1,
+       177.0
+      ],
+      "severity": "medium",
+      "area_ratio": 0.19607,
+      "uncertain": false
+     },
+     {
+      "id": "det-001",
+      "class": "inclusion",
+      "class_id": 1,
+      "confidence": 0.28339,
+      "x": 0.197269,
+      "y": 0.217032,
+      "width": 0.583223,
+      "height": 0.335904,
+      "bbox": [
+       63.1,
+       69.5,
+       249.8,
+       176.9
+      ],
+      "pixel_box": [
+       63.1,
+       69.5,
+       249.8,
+       176.9
+      ],
+      "severity": "medium",
+      "area_ratio": 0.195907,
+      "uncertain": false
+     },
+     {
+      "id": "det-001",
+      "class": "inclusion",
+      "class_id": 1,
+      "confidence": 0.27474,
+      "x": 0.19532,
+      "y": 0.215723,
+      "width": 0.582931,
+      "height": 0.337162,
+      "bbox": [
+       62.5,
+       69.0,
+       249.0,
+       176.9
+      ],
+      "pixel_box": [
+       62.5,
+       69.0,
+       249.0,
+       176.9
+      ],
+      "severity": "medium",
+      "area_ratio": 0.196542,
+      "uncertain": false
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 809.91,
+    "inference_ms": 127.65,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": "artifacts\\inspections\\VID-20261212-44E7CA3B_video.mp4",
+    "video_summary": {
+     "source_fps": 10.0,
+     "duration_s": 3.0,
+     "source_frames": 30,
+     "sampled_frames": 6,
+     "sample_fps": 2.0,
+     "max_frames": 12,
+     "timeline": [
+      {
+       "frame": 0,
+       "timestamp_s": 0.0,
+       "decision": "MANUAL_REVIEW",
+       "severity": "medium",
+       "defects": 1,
+       "top_confidence": 0.28489,
+       "inference_ms": 134.23
+      },
+      {
+       "frame": 5,
+       "timestamp_s": 0.5,
+       "decision": "PASS",
+       "severity": "none",
+       "defects": 0,
+       "top_confidence": null,
+       "inference_ms": 136.35
+      },
+      {
+       "frame": 10,
+       "timestamp_s": 1.0,
+       "decision": "MANUAL_REVIEW",
+       "severity": "medium",
+       "defects": 1,
+       "top_confidence": 0.28339,
+       "inference_ms": 134.95
+      },
+      {
+       "frame": 15,
+       "timestamp_s": 1.5,
+       "decision": "PASS",
+       "severity": "none",
+       "defects": 0,
+       "top_confidence": null,
+       "inference_ms": 119.11
+      },
+      {
+       "frame": 20,
+       "timestamp_s": 2.0,
+       "decision": "MANUAL_REVIEW",
+       "severity": "medium",
+       "defects": 1,
+       "top_confidence": 0.27474,
+       "inference_ms": 117.98
+      },
+      {
+       "frame": 25,
+       "timestamp_s": 2.5,
+       "decision": "PASS",
+       "severity": "none",
+       "defects": 0,
+       "top_confidence": null,
+       "inference_ms": 123.27
+      }
+     ],
+     "reject_frames": 0,
+     "review_frames": 3,
+     "pass_frames": 3
+    },
+    "review_status": "PENDING",
+    "final_decision": null,
+    "reviewer": null,
+    "review_notes": null,
+    "reviewed_at": null,
+    "image_url": "/inspection-media/VID-20261212-44E7CA3B_original.jpg",
+    "annotated_url": "/inspection-media/VID-20261212-44E7CA3B_annotated.jpg",
+    "video_url": "/inspection-media/VID-20261212-44E7CA3B_video.mp4"
+   },
+   {
+    "id": "INS-20261212-D9250CEE",
+    "created_at": "2026-12-12T04:45:51.512560+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-D9250CEE_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-D9250CEE_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "At least one detection is close to the operating threshold; the model is uncertain.",
+     "Uncertain detections require a human decision."
+    ],
+    "defects": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "confidence": 0.19455,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "uncertain": true,
+      "area_ratio": 0.437998
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "class_id": 0,
+      "confidence": 0.19455,
+      "x": 0.015722,
+      "y": 0.488603,
+      "width": 0.984278,
+      "height": 0.444994,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "pixel_box": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "area_ratio": 0.437998,
+      "uncertain": true
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 134.32,
+    "inference_ms": 132.28,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "COMPLETED",
+    "final_decision": "REJECT",
+    "reviewer": "QA engineer",
+    "review_notes": "Confirmed crazing with a certified visual standard.",
+    "reviewed_at": "2026-12-12T04:45:51.728086+00:00",
+    "image_url": "/inspection-media/INS-20261212-D9250CEE_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-D9250CEE_annotated.jpg",
+    "video_url": null
+   },
+   {
+    "id": "INS-20261212-519ACC51",
+    "created_at": "2026-12-12T04:45:36.651696+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-519ACC51_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-519ACC51_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "At least one detection is close to the operating threshold; the model is uncertain.",
+     "Uncertain detections require a human decision."
+    ],
+    "defects": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "confidence": 0.19455,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "uncertain": true,
+      "area_ratio": 0.437998
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "class_id": 0,
+      "confidence": 0.19455,
+      "x": 0.015722,
+      "y": 0.488603,
+      "width": 0.984278,
+      "height": 0.444994,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "pixel_box": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "area_ratio": 0.437998,
+      "uncertain": true
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 143.26,
+    "inference_ms": 140.92,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "COMPLETED",
+    "final_decision": "REJECT",
+    "reviewer": "QA engineer",
+    "review_notes": "Confirmed crazing with a certified visual standard.",
+    "reviewed_at": "2026-12-12T04:45:36.869753+00:00",
+    "image_url": "/inspection-media/INS-20261212-519ACC51_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-519ACC51_annotated.jpg",
+    "video_url": null
+   },
+   {
+    "id": "INS-20261212-982CA2FB",
+    "created_at": "2026-12-12T04:45:05.751172+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-982CA2FB_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-982CA2FB_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "At least one detection is close to the operating threshold; the model is uncertain.",
+     "Uncertain detections require a human decision."
+    ],
+    "defects": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "confidence": 0.19455,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "uncertain": true,
+      "area_ratio": 0.437998
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "class_id": 0,
+      "confidence": 0.19455,
+      "x": 0.015722,
+      "y": 0.488603,
+      "width": 0.984278,
+      "height": 0.444994,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "pixel_box": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "area_ratio": 0.437998,
+      "uncertain": true
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 151.78,
+    "inference_ms": 125.08,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "COMPLETED",
+    "final_decision": "REJECT",
+    "reviewer": "QA engineer",
+    "review_notes": "Confirmed crazing with a certified visual standard.",
+    "reviewed_at": "2026-12-12T04:45:05.969096+00:00",
+    "image_url": "/inspection-media/INS-20261212-982CA2FB_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-982CA2FB_annotated.jpg",
+    "video_url": null
+   },
+   {
+    "id": "VID-20261212-71E76B55",
+    "created_at": "2026-12-12T04:44:35.930983+00:00",
+    "source_type": "video",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 video sampled",
+    "original_filename": "synthetic-line_mp4",
+    "image_path": "artifacts\\inspections\\VID-20261212-71E76B55_original.jpg",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-71E76B55_annotated.jpg",
+    "image_width": 320,
+    "image_height": 320,
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "Aggregate of 6 sampled frames; worst-case decision retained."
+    ],
+    "defects": [
+     {
+      "class": "inclusion",
+      "confidence": 0.28489,
+      "bbox": [
+       63.1,
+       69.1,
+       249.1,
+       177.0
+      ],
+      "severity": "medium",
+      "uncertain": false,
+      "area_ratio": 0.19607
+     },
+     {
+      "class": "inclusion",
+      "confidence": 0.28339,
+      "bbox": [
+       63.1,
+       69.5,
+       249.8,
+       176.9
+      ],
+      "severity": "medium",
+      "uncertain": false,
+      "area_ratio": 0.195907
+     },
+     {
+      "class": "inclusion",
+      "confidence": 0.27474,
+      "bbox": [
+       62.5,
+       69.0,
+       249.0,
+       176.9
+      ],
+      "severity": "medium",
+      "uncertain": false,
+      "area_ratio": 0.196542
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "inclusion",
+      "class_id": 1,
+      "confidence": 0.28489,
+      "x": 0.197202,
+      "y": 0.215935,
+      "width": 0.581294,
+      "height": 0.3373,
+      "bbox": [
+       63.1,
+       69.1,
+       249.1,
+       177.0
+      ],
+      "pixel_box": [
+       63.1,
+       69.1,
+       249.1,
+       177.0
+      ],
+      "severity": "medium",
+      "area_ratio": 0.19607,
+      "uncertain": false
+     },
+     {
+      "id": "det-001",
+      "class": "inclusion",
+      "class_id": 1,
+      "confidence": 0.28339,
+      "x": 0.197269,
+      "y": 0.217032,
+      "width": 0.583223,
+      "height": 0.335904,
+      "bbox": [
+       63.1,
+       69.5,
+       249.8,
+       176.9
+      ],
+      "pixel_box": [
+       63.1,
+       69.5,
+       249.8,
+       176.9
+      ],
+      "severity": "medium",
+      "area_ratio": 0.195907,
+      "uncertain": false
+     },
+     {
+      "id": "det-001",
+      "class": "inclusion",
+      "class_id": 1,
+      "confidence": 0.27474,
+      "x": 0.19532,
+      "y": 0.215723,
+      "width": 0.582931,
+      "height": 0.337162,
+      "bbox": [
+       62.5,
+       69.0,
+       249.0,
+       176.9
+      ],
+      "pixel_box": [
+       62.5,
+       69.0,
+       249.0,
+       176.9
+      ],
+      "severity": "medium",
+      "area_ratio": 0.196542,
+      "uncertain": false
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 839.44,
+    "inference_ms": 126.86,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": "artifacts\\inspections\\VID-20261212-71E76B55_video.mp4",
+    "video_summary": {
+     "source_fps": 10.0,
+     "duration_s": 3.0,
+     "source_frames": 30,
+     "sampled_frames": 6,
+     "sample_fps": 2.0,
+     "max_frames": 12,
+     "timeline": [
+      {
+       "frame": 0,
+       "timestamp_s": 0.0,
+       "decision": "MANUAL_REVIEW",
+       "severity": "medium",
+       "defects": 1,
+       "top_confidence": 0.28489,
+       "inference_ms": 115.84
+      },
+      {
+       "frame": 5,
+       "timestamp_s": 0.5,
+       "decision": "PASS",
+       "severity": "none",
+       "defects": 0,
+       "top_confidence": null,
+       "inference_ms": 129.08
+      },
+      {
+       "frame": 10,
+       "timestamp_s": 1.0,
+       "decision": "MANUAL_REVIEW",
+       "severity": "medium",
+       "defects": 1,
+       "top_confidence": 0.28339,
+       "inference_ms": 130.77
+      },
+      {
+       "frame": 15,
+       "timestamp_s": 1.5,
+       "decision": "PASS",
+       "severity": "none",
+       "defects": 0,
+       "top_confidence": null,
+       "inference_ms": 126.05
+      },
+      {
+       "frame": 20,
+       "timestamp_s": 2.0,
+       "decision": "MANUAL_REVIEW",
+       "severity": "medium",
+       "defects": 1,
+       "top_confidence": 0.27474,
+       "inference_ms": 139.51
+      },
+      {
+       "frame": 25,
+       "timestamp_s": 2.5,
+       "decision": "PASS",
+       "severity": "none",
+       "defects": 0,
+       "top_confidence": null,
+       "inference_ms": 119.91
+      }
+     ],
+     "reject_frames": 0,
+     "review_frames": 3,
+     "pass_frames": 3
+    },
+    "review_status": "PENDING",
+    "final_decision": null,
+    "reviewer": null,
+    "review_notes": null,
+    "reviewed_at": null,
+    "image_url": "/inspection-media/VID-20261212-71E76B55_original.jpg",
+    "annotated_url": "/inspection-media/VID-20261212-71E76B55_annotated.jpg",
+    "video_url": "/inspection-media/VID-20261212-71E76B55_video.mp4"
+   },
+   {
+    "id": "INS-20261212-184FAB74",
+    "created_at": "2026-12-12T04:30:31.157005+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-184FAB74_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-184FAB74_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "At least one detection is close to the operating threshold; the model is uncertain.",
+     "Uncertain detections require a human decision."
+    ],
+    "defects": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "confidence": 0.19455,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "uncertain": true,
+      "area_ratio": 0.437998
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "class_id": 0,
+      "confidence": 0.19455,
+      "x": 0.015722,
+      "y": 0.488603,
+      "width": 0.984278,
+      "height": 0.444994,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "pixel_box": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "area_ratio": 0.437998,
+      "uncertain": true
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 93.27,
+    "inference_ms": 91.69,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "PENDING",
+    "final_decision": null,
+    "reviewer": null,
+    "review_notes": null,
+    "reviewed_at": null,
+    "image_url": "/inspection-media/INS-20261212-184FAB74_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-184FAB74_annotated.jpg",
+    "video_url": null
+   },
+   {
+    "id": "INS-20261212-5025756D",
+    "created_at": "2026-12-12T04:30:30.968829+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-5025756D_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-5025756D_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "PASS",
+    "severity": "none",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "No defect detections above the operating threshold."
+    ],
+    "defects": [],
+    "detections": [],
+    "model_id": "yolov11s_baseline",
+    "model_name": "YOLO11 Small",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 303.15,
+    "inference_ms": 41.94,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "PENDING",
+    "final_decision": null,
+    "reviewer": null,
+    "review_notes": null,
+    "reviewed_at": null,
+    "image_url": "/inspection-media/INS-20261212-5025756D_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-5025756D_annotated.jpg",
+    "video_url": null
+   },
+   {
+    "id": "INS-20261212-5C588F1B",
+    "created_at": "2026-12-12T04:30:30.600131+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-5C588F1B_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-5C588F1B_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "PASS",
+    "severity": "none",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "No defect detections above the operating threshold."
+    ],
+    "defects": [],
+    "detections": [],
+    "model_id": "yolov11n_baseline",
+    "model_name": "YOLO11 Nano",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 13.62,
+    "inference_ms": 12.14,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "PENDING",
+    "final_decision": null,
+    "reviewer": null,
+    "review_notes": null,
+    "reviewed_at": null,
+    "image_url": "/inspection-media/INS-20261212-5C588F1B_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-5C588F1B_annotated.jpg",
+    "video_url": null
+   },
+   {
+    "id": "INS-20261212-DE86B660",
+    "created_at": "2026-12-12T04:27:41.279537+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-DE86B660_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-DE86B660_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "PASS",
+    "severity": "none",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "No defect detections above the operating threshold."
+    ],
+    "defects": [],
+    "detections": [],
+    "model_id": "yolov11n_baseline",
+    "model_name": "YOLO11 Nano",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 143.36,
+    "inference_ms": 12.69,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "PENDING",
+    "final_decision": null,
+    "reviewer": null,
+    "review_notes": null,
+    "reviewed_at": null,
+    "image_url": "/inspection-media/INS-20261212-DE86B660_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-DE86B660_annotated.jpg",
+    "video_url": null
+   },
+   {
+    "id": "INS-20261212-E27B3219",
+    "created_at": "2026-12-12T04:24:29.377433+00:00",
+    "source_type": "sample",
+    "industry": "Steel manufacturing",
+    "product": null,
+    "production_batch": null,
+    "inspection_profile": "Steel surface \u00b7 default",
+    "original_filename": "crazing_103.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-E27B3219_original.jpg",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-E27B3219_annotated.jpg",
+    "image_width": 200,
+    "image_height": 200,
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "requires_human_confirmation": true,
+    "reasons": [
+     "At least one detection is close to the operating threshold; the model is uncertain.",
+     "Uncertain detections require a human decision."
+    ],
+    "defects": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "confidence": 0.19455,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "uncertain": true,
+      "area_ratio": 0.437998
+     }
+    ],
+    "detections": [
+     {
+      "id": "det-001",
+      "class": "crazing",
+      "class_id": 0,
+      "confidence": 0.19455,
+      "x": 0.015722,
+      "y": 0.488603,
+      "width": 0.984278,
+      "height": 0.444994,
+      "bbox": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "pixel_box": [
+       3.1,
+       97.7,
+       200.0,
+       186.7
+      ],
+      "severity": "high",
+      "area_ratio": 0.437998,
+      "uncertain": true
+     }
+    ],
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "model_version": "1.0.0",
+    "confidence_threshold": 0.175,
+    "processing_ms": 773.4,
+    "inference_ms": 100.24,
+    "policy_version": "provisional-1.0",
+    "frame_index": null,
+    "video_path": null,
+    "video_summary": {},
+    "review_status": "PENDING",
+    "final_decision": null,
+    "reviewer": null,
+    "review_notes": null,
+    "reviewed_at": null,
+    "image_url": "/inspection-media/INS-20261212-E27B3219_original.jpg",
+    "annotated_url": "/inspection-media/INS-20261212-E27B3219_annotated.jpg",
+    "video_url": null
+   }
+  ],
+  "total": 13,
+  "limit": 50,
+  "offset": 0
+ },
+ "/api/analytics/summary": {
+  "total_inspections": 13,
+  "pass_count": 3,
+  "review_count": 10,
+  "reject_count": 0,
+  "pending_reviews": 8,
+  "inspections_last_24h": 13,
+  "inspections_last_7d": 13,
+  "inspection_rate_per_hour": 0.54,
+  "model_confidence": 0.2432,
+  "detections_last_7d": 16,
+  "by_model": [
+   {
+    "model_id": "yolov11m_baseline",
+    "n": 10,
+    "avg_ms": 447.491
+   },
+   {
+    "model_id": "yolov11n_baseline",
+    "n": 2,
+    "avg_ms": 78.49000000000001
+   },
+   {
+    "model_id": "yolov11s_baseline",
+    "n": 1,
+    "avg_ms": 303.15
+   }
+  ],
+  "by_decision": [
+   {
+    "decision": "PASS",
+    "n": 3
+   },
+   {
+    "decision": "MANUAL_REVIEW",
+    "n": 10
+   },
+   {
+    "decision": "REJECT",
+    "n": 0
+   }
+  ],
+  "generated_at": "2026-12-12T05:27:33.790885+00:00",
+  "active_model": {
+   "id": "yolov11m_baseline",
+   "name": "YOLO11 Medium",
+   "architecture": "YOLO11m",
+   "version": "1.0.0",
+   "checkpoint_path": "artifacts\\checkpoints\\yolov11m_baseline_best.pt",
+   "onnx_path": "artifacts\\models\\yolov11m_baseline.onnx",
+   "checkpoint_size_mb": 38.603,
+   "onnx_size_mb": 76.534,
+   "supported_industry": "Steel manufacturing",
+   "classes": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+   ],
+   "confidence_threshold": 0.175,
+   "metrics": {
+    "precision": 0.693233,
+    "recall": 0.761983,
+    "f1": 0.725984,
+    "map50": 0.760008,
+    "map50_95": 0.407189,
+    "false_negative_rate": 0.238017,
+    "split": "test",
+    "image_count": 269,
+    "per_class": {
+     "crazing": {
+      "tp": 36,
+      "fp": 46,
+      "fn": 54,
+      "precision": 0.439024,
+      "recall": 0.4,
+      "f1": 0.418605,
+      "false_negative_rate": 0.6,
+      "mean_confidence_tp": 0.325951
+     },
+     "inclusion": {
+      "tp": 95,
+      "fp": 51,
+      "fn": 17,
+      "precision": 0.650685,
+      "recall": 0.848214,
+      "f1": 0.736434,
+      "false_negative_rate": 0.151786,
+      "mean_confidence_tp": 0.610715
+     },
+     "patches": {
+      "tp": 127,
+      "fp": 33,
+      "fn": 8,
+      "precision": 0.79375,
+      "recall": 0.940741,
+      "f1": 0.861017,
+      "false_negative_rate": 0.059259,
+      "mean_confidence_tp": 0.691504
+     },
+     "pitted_surface": {
+      "tp": 73,
+      "fp": 10,
+      "fn": 17,
+      "precision": 0.879518,
+      "recall": 0.811111,
+      "f1": 0.843931,
+      "false_negative_rate": 0.188889,
+      "mean_confidence_tp": 0.640477
+     },
+     "rolled-in_scale": {
+      "tp": 63,
+      "fp": 49,
+      "fn": 42,
+      "precision": 0.5625,
+      "recall": 0.6,
+      "f1": 0.580645,
+      "false_negative_rate": 0.4,
+      "mean_confidence_tp": 0.434826
+     },
+     "scratches": {
+      "tp": 67,
+      "fp": 15,
+      "fn": 6,
+      "precision": 0.817073,
+      "recall": 0.917808,
+      "f1": 0.864516,
+      "false_negative_rate": 0.082192,
+      "mean_confidence_tp": 0.656729
+     }
+    },
+    "per_class_map50_95": {
+     "crazing": 0.130905,
+     "inclusion": 0.459821,
+     "patches": 0.6318,
+     "pitted_surface": 0.541515,
+     "rolled-in_scale": 0.237718,
+     "scratches": 0.441378
+    }
+   },
+   "validation": {
+    "precision": 0.709821,
+    "recall": 0.766881,
+    "f2": 0.754747,
+    "split": "validation",
+    "image_count": 271
+   },
+   "training": {
+    "dataset": "NEU-DET (Colab T4)",
+    "epochs": 20,
+    "input_size": 256,
+    "pretrained": true
+   },
+   "evaluation": {
+    "test_metrics_path": "results\\evaluation\\yolov11m_baseline_test\\yolov11m_baseline_test_metrics.json",
+    "calibration_path": "results\\evaluation\\yolov11m_baseline\\yolov11m_baseline_calibration.json"
+   },
+   "registered_at": "2026-12-11T10:04:16.816564+00:00",
+   "status": "available",
+   "is_champion": true,
+   "is_active": true,
+   "sha256": "73ffc453ad921a4cf0aa9f27f3d6d4ca594179ed775d71459641557b1ff74e1d",
+   "onnx_sha256": "5ff8162c8b352342ff9e8f8acc9d005621172703519a2f0366fee53d0243097b",
+   "imgsz": 256,
+   "params_m": 20.03,
+   "latency": {
+    "p50_ms": null,
+    "p95_ms": null,
+    "fps": null,
+    "source": null
+   },
+   "available": true,
+   "checkpoint_available": true,
+   "onnx_available": true
+  },
+  "champion": "yolov11m_baseline"
+ },
+ "/api/analytics/defects": {
+  "by_class": [
+   {
+    "class": "inclusion",
+    "n": 9,
+    "avg_confidence": 0.2810066666666666
+   },
+   {
+    "class": "crazing",
+    "n": 7,
+    "avg_confidence": 0.19455
+   }
+  ],
+  "by_decision": [
+   {
+    "decision": "MANUAL_REVIEW",
+    "n": 10
+   },
+   {
+    "decision": "PASS",
+    "n": 3
+   }
+  ],
+  "by_severity": [
+   {
+    "severity": "high",
+    "n": 7
+   },
+   {
+    "severity": "medium",
+    "n": 3
+   },
+   {
+    "severity": "none",
+    "n": 3
+   }
+  ],
+  "timeline": [
+   {
+    "day": "2026-12-12",
+    "n": 13,
+    "rejects": 0
+   }
+  ],
+  "by_model": [
+   {
+    "model_id": "yolov11m_baseline",
+    "model_name": "YOLO11 Medium",
+    "n": 10,
+    "rejects": 0,
+    "avg_ms": 447.491
+   },
+   {
+    "model_id": "yolov11n_baseline",
+    "model_name": "YOLO11 Nano",
+    "n": 2,
+    "rejects": 0,
+    "avg_ms": 78.49000000000001
+   },
+   {
+    "model_id": "yolov11s_baseline",
+    "model_name": "YOLO11 Small",
+    "n": 1,
+    "rejects": 0,
+    "avg_ms": 303.15
+   }
+  ],
+  "recent_defects": [
+   {
+    "inspection_id": "INS-20261212-16B2D2B5",
+    "created_at": "2026-12-12T04:55:53.523180+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "model_name": "YOLO11 Medium",
+    "class": "crazing",
+    "confidence": 0.19455,
+    "severity_detail": "high",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-16B2D2B5_annotated.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-16B2D2B5_original.jpg"
+   },
+   {
+    "inspection_id": "INS-20261212-1F040E04",
+    "created_at": "2026-12-12T04:55:42.070145+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "model_name": "YOLO11 Medium",
+    "class": "crazing",
+    "confidence": 0.19455,
+    "severity_detail": "high",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-1F040E04_annotated.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-1F040E04_original.jpg"
+   },
+   {
+    "inspection_id": "VID-20261212-8334D093",
+    "created_at": "2026-12-12T04:55:16.708460+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "model_name": "YOLO11 Medium",
+    "class": "inclusion",
+    "confidence": 0.28489,
+    "severity_detail": "medium",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-8334D093_annotated.jpg",
+    "image_path": "artifacts\\inspections\\VID-20261212-8334D093_original.jpg"
+   },
+   {
+    "inspection_id": "VID-20261212-8334D093",
+    "created_at": "2026-12-12T04:55:16.708460+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "model_name": "YOLO11 Medium",
+    "class": "inclusion",
+    "confidence": 0.28339,
+    "severity_detail": "medium",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-8334D093_annotated.jpg",
+    "image_path": "artifacts\\inspections\\VID-20261212-8334D093_original.jpg"
+   },
+   {
+    "inspection_id": "VID-20261212-8334D093",
+    "created_at": "2026-12-12T04:55:16.708460+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "model_name": "YOLO11 Medium",
+    "class": "inclusion",
+    "confidence": 0.27474,
+    "severity_detail": "medium",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-8334D093_annotated.jpg",
+    "image_path": "artifacts\\inspections\\VID-20261212-8334D093_original.jpg"
+   },
+   {
+    "inspection_id": "VID-20261212-44E7CA3B",
+    "created_at": "2026-12-12T04:46:04.921807+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "model_name": "YOLO11 Medium",
+    "class": "inclusion",
+    "confidence": 0.28489,
+    "severity_detail": "medium",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-44E7CA3B_annotated.jpg",
+    "image_path": "artifacts\\inspections\\VID-20261212-44E7CA3B_original.jpg"
+   },
+   {
+    "inspection_id": "VID-20261212-44E7CA3B",
+    "created_at": "2026-12-12T04:46:04.921807+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "model_name": "YOLO11 Medium",
+    "class": "inclusion",
+    "confidence": 0.28339,
+    "severity_detail": "medium",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-44E7CA3B_annotated.jpg",
+    "image_path": "artifacts\\inspections\\VID-20261212-44E7CA3B_original.jpg"
+   },
+   {
+    "inspection_id": "VID-20261212-44E7CA3B",
+    "created_at": "2026-12-12T04:46:04.921807+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "model_name": "YOLO11 Medium",
+    "class": "inclusion",
+    "confidence": 0.27474,
+    "severity_detail": "medium",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-44E7CA3B_annotated.jpg",
+    "image_path": "artifacts\\inspections\\VID-20261212-44E7CA3B_original.jpg"
+   },
+   {
+    "inspection_id": "INS-20261212-D9250CEE",
+    "created_at": "2026-12-12T04:45:51.512560+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "model_name": "YOLO11 Medium",
+    "class": "crazing",
+    "confidence": 0.19455,
+    "severity_detail": "high",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-D9250CEE_annotated.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-D9250CEE_original.jpg"
+   },
+   {
+    "inspection_id": "INS-20261212-519ACC51",
+    "created_at": "2026-12-12T04:45:36.651696+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "model_name": "YOLO11 Medium",
+    "class": "crazing",
+    "confidence": 0.19455,
+    "severity_detail": "high",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-519ACC51_annotated.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-519ACC51_original.jpg"
+   },
+   {
+    "inspection_id": "INS-20261212-982CA2FB",
+    "created_at": "2026-12-12T04:45:05.751172+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "high",
+    "model_name": "YOLO11 Medium",
+    "class": "crazing",
+    "confidence": 0.19455,
+    "severity_detail": "high",
+    "annotated_path": "artifacts\\inspections\\INS-20261212-982CA2FB_annotated.jpg",
+    "image_path": "artifacts\\inspections\\INS-20261212-982CA2FB_original.jpg"
+   },
+   {
+    "inspection_id": "VID-20261212-71E76B55",
+    "created_at": "2026-12-12T04:44:35.930983+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "model_name": "YOLO11 Medium",
+    "class": "inclusion",
+    "confidence": 0.28489,
+    "severity_detail": "medium",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-71E76B55_annotated.jpg",
+    "image_path": "artifacts\\inspections\\VID-20261212-71E76B55_original.jpg"
+   },
+   {
+    "inspection_id": "VID-20261212-71E76B55",
+    "created_at": "2026-12-12T04:44:35.930983+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "model_name": "YOLO11 Medium",
+    "class": "inclusion",
+    "confidence": 0.28339,
+    "severity_detail": "medium",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-71E76B55_annotated.jpg",
+    "image_path": "artifacts\\inspections\\VID-20261212-71E76B55_original.jpg"
+   },
+   {
+    "inspection_id": "VID-20261212-71E76B55",
+    "created_at": "2026-12-12T04:44:35.930983+00:00",
+    "decision": "MANUAL_REVIEW",
+    "severity": "medium",
+    "model_name": "YOLO11 Medium",
+    "class": "inclusion",
+    "confidence": 0.27474,
+    "severity_detail": "medium",
+    "annotated_path": "artifacts\\inspections\\VID-20261212-71E76B55_annotated.jpg",
+    "image_path": "artifacts\\inspections\\VID-20261212-71E76B55_original.jpg"
+   }
+  ]
+ },
+ "/api/analytics/performance": {
+  "models": [
+   {
+    "id": "yolov11m_baseline",
+    "name": "YOLO11 Medium",
+    "architecture": "YOLO11m",
+    "version": "1.0.0",
+    "checkpoint_path": "artifacts\\checkpoints\\yolov11m_baseline_best.pt",
+    "onnx_path": "artifacts\\models\\yolov11m_baseline.onnx",
+    "checkpoint_size_mb": 38.603,
+    "onnx_size_mb": 76.534,
+    "supported_industry": "Steel manufacturing",
+    "classes": [
+     "crazing",
+     "inclusion",
+     "patches",
+     "pitted_surface",
+     "rolled-in_scale",
+     "scratches"
+    ],
+    "confidence_threshold": 0.175,
+    "metrics": {
+     "precision": 0.693233,
+     "recall": 0.761983,
+     "f1": 0.725984,
+     "map50": 0.760008,
+     "map50_95": 0.407189,
+     "false_negative_rate": 0.238017,
+     "split": "test",
+     "image_count": 269,
+     "per_class": {
+      "crazing": {
+       "tp": 36,
+       "fp": 46,
+       "fn": 54,
+       "precision": 0.439024,
+       "recall": 0.4,
+       "f1": 0.418605,
+       "false_negative_rate": 0.6,
+       "mean_confidence_tp": 0.325951
+      },
+      "inclusion": {
+       "tp": 95,
+       "fp": 51,
+       "fn": 17,
+       "precision": 0.650685,
+       "recall": 0.848214,
+       "f1": 0.736434,
+       "false_negative_rate": 0.151786,
+       "mean_confidence_tp": 0.610715
+      },
+      "patches": {
+       "tp": 127,
+       "fp": 33,
+       "fn": 8,
+       "precision": 0.79375,
+       "recall": 0.940741,
+       "f1": 0.861017,
+       "false_negative_rate": 0.059259,
+       "mean_confidence_tp": 0.691504
+      },
+      "pitted_surface": {
+       "tp": 73,
+       "fp": 10,
+       "fn": 17,
+       "precision": 0.879518,
+       "recall": 0.811111,
+       "f1": 0.843931,
+       "false_negative_rate": 0.188889,
+       "mean_confidence_tp": 0.640477
+      },
+      "rolled-in_scale": {
+       "tp": 63,
+       "fp": 49,
+       "fn": 42,
+       "precision": 0.5625,
+       "recall": 0.6,
+       "f1": 0.580645,
+       "false_negative_rate": 0.4,
+       "mean_confidence_tp": 0.434826
+      },
+      "scratches": {
+       "tp": 67,
+       "fp": 15,
+       "fn": 6,
+       "precision": 0.817073,
+       "recall": 0.917808,
+       "f1": 0.864516,
+       "false_negative_rate": 0.082192,
+       "mean_confidence_tp": 0.656729
+      }
+     },
+     "per_class_map50_95": {
+      "crazing": 0.130905,
+      "inclusion": 0.459821,
+      "patches": 0.6318,
+      "pitted_surface": 0.541515,
+      "rolled-in_scale": 0.237718,
+      "scratches": 0.441378
+     }
+    },
+    "validation": {
+     "precision": 0.709821,
+     "recall": 0.766881,
+     "f2": 0.754747,
+     "split": "validation",
+     "image_count": 271
+    },
+    "training": {
+     "dataset": "NEU-DET (Colab T4)",
+     "epochs": 20,
+     "input_size": 256,
+     "pretrained": true
+    },
+    "evaluation": {
+     "test_metrics_path": "results\\evaluation\\yolov11m_baseline_test\\yolov11m_baseline_test_metrics.json",
+     "calibration_path": "results\\evaluation\\yolov11m_baseline\\yolov11m_baseline_calibration.json"
+    },
+    "registered_at": "2026-12-11T10:04:16.816564+00:00",
+    "status": "available",
+    "is_champion": true,
+    "is_active": true,
+    "sha256": "73ffc453ad921a4cf0aa9f27f3d6d4ca594179ed775d71459641557b1ff74e1d",
+    "onnx_sha256": "5ff8162c8b352342ff9e8f8acc9d005621172703519a2f0366fee53d0243097b",
+    "imgsz": 256,
+    "params_m": 20.03,
+    "latency": {
+     "p50_ms": null,
+     "p95_ms": null,
+     "fps": null,
+     "source": null
+    },
+    "available": true,
+    "checkpoint_available": true,
+    "onnx_available": true
+   },
+   {
+    "id": "yolov11n_baseline",
+    "name": "YOLO11 Nano",
+    "architecture": "YOLO11n",
+    "version": "1.0.0",
+    "checkpoint_path": "artifacts\\checkpoints\\yolov11n_baseline_best.pt",
+    "onnx_path": "artifacts\\models\\yolov11n_baseline.onnx",
+    "checkpoint_size_mb": 5.179,
+    "onnx_size_mb": 9.944,
+    "supported_industry": "Steel manufacturing",
+    "classes": [
+     "crazing",
+     "inclusion",
+     "patches",
+     "pitted_surface",
+     "rolled-in_scale",
+     "scratches"
+    ],
+    "confidence_threshold": 0.15,
+    "metrics": {
+     "precision": 0.706897,
+     "recall": 0.745455,
+     "f1": 0.725664,
+     "map50": 0.744672,
+     "map50_95": 0.407646,
+     "false_negative_rate": 0.254545,
+     "split": "test",
+     "image_count": 269,
+     "per_class": {
+      "crazing": {
+       "tp": 30,
+       "fp": 29,
+       "fn": 60,
+       "precision": 0.508475,
+       "recall": 0.333333,
+       "f1": 0.402685,
+       "false_negative_rate": 0.666667,
+       "mean_confidence_tp": 0.287233
+      },
+      "inclusion": {
+       "tp": 90,
+       "fp": 49,
+       "fn": 22,
+       "precision": 0.647482,
+       "recall": 0.803571,
+       "f1": 0.717131,
+       "false_negative_rate": 0.196429,
+       "mean_confidence_tp": 0.63808
+      },
+      "patches": {
+       "tp": 126,
+       "fp": 38,
+       "fn": 9,
+       "precision": 0.768293,
+       "recall": 0.933333,
+       "f1": 0.842809,
+       "false_negative_rate": 0.066667,
+       "mean_confidence_tp": 0.723655
+      },
+      "pitted_surface": {
+       "tp": 77,
+       "fp": 6,
+       "fn": 13,
+       "precision": 0.927711,
+       "recall": 0.855556,
+       "f1": 0.890173,
+       "false_negative_rate": 0.144444,
+       "mean_confidence_tp": 0.706741
+      },
+      "rolled-in_scale": {
+       "tp": 62,
+       "fp": 42,
+       "fn": 43,
+       "precision": 0.596154,
+       "recall": 0.590476,
+       "f1": 0.593301,
+       "false_negative_rate": 0.409524,
+       "mean_confidence_tp": 0.465542
+      },
+      "scratches": {
+       "tp": 66,
+       "fp": 23,
+       "fn": 7,
+       "precision": 0.741573,
+       "recall": 0.90411,
+       "f1": 0.814815,
+       "false_negative_rate": 0.09589,
+       "mean_confidence_tp": 0.664892
+      }
+     },
+     "per_class_map50_95": {
+      "crazing": 0.104742,
+      "inclusion": 0.464676,
+      "patches": 0.611045,
+      "pitted_surface": 0.558275,
+      "rolled-in_scale": 0.262904,
+      "scratches": 0.444234
+     }
+    },
+    "validation": {
+     "precision": 0.704718,
+     "recall": 0.744373,
+     "f2": 0.736089,
+     "split": "validation",
+     "image_count": 271
+    },
+    "training": {
+     "dataset": "NEU-DET (Colab T4)",
+     "epochs": 20,
+     "input_size": 256,
+     "pretrained": true
+    },
+    "evaluation": {
+     "test_metrics_path": "results\\evaluation\\yolov11n_baseline_test\\yolov11n_baseline_test_metrics.json",
+     "calibration_path": "results\\evaluation\\yolov11n_baseline\\yolov11n_baseline_calibration.from-results-zip-19abfd91.json"
+    },
+    "registered_at": "2026-12-11T09:55:30.636205+00:00",
+    "status": "available",
+    "is_champion": false,
+    "is_active": false,
+    "sha256": "100de29dda5875c3f8f6816b7eca075276f29093c0ffee5df8609f952b62eae7",
+    "onnx_sha256": "853aaf676665737bb757bc34e464c7f3e57dfe13fdc20972dbf4c757efa150d1",
+    "imgsz": 256,
+    "params_m": 2.58,
+    "latency": {
+     "p50_ms": 15.047,
+     "p95_ms": 16.263,
+     "fps": 66.46,
+     "source": "measured"
+    },
+    "available": true,
+    "checkpoint_available": true,
+    "onnx_available": true
+   },
+   {
+    "id": "yolov11s_baseline",
+    "name": "YOLO11 Small",
+    "architecture": "YOLO11s",
+    "version": "1.0.0",
+    "checkpoint_path": "artifacts\\checkpoints\\yolov11s_baseline_best.pt",
+    "onnx_path": "artifacts\\models\\yolov11s_baseline.onnx",
+    "checkpoint_size_mb": 18.251,
+    "onnx_size_mb": 36.006,
+    "supported_industry": "Steel manufacturing",
+    "classes": [
+     "crazing",
+     "inclusion",
+     "patches",
+     "pitted_surface",
+     "rolled-in_scale",
+     "scratches"
+    ],
+    "confidence_threshold": 0.175,
+    "metrics": {
+     "precision": 0.697819,
+     "recall": 0.740496,
+     "f1": 0.718524,
+     "map50": 0.756878,
+     "map50_95": 0.409444,
+     "false_negative_rate": 0.259504,
+     "split": "test",
+     "image_count": 269,
+     "per_class": {
+      "crazing": {
+       "tp": 27,
+       "fp": 46,
+       "fn": 63,
+       "precision": 0.369863,
+       "recall": 0.3,
+       "f1": 0.331288,
+       "false_negative_rate": 0.7,
+       "mean_confidence_tp": 0.384684
+      },
+      "inclusion": {
+       "tp": 90,
+       "fp": 47,
+       "fn": 22,
+       "precision": 0.656934,
+       "recall": 0.803571,
+       "f1": 0.722892,
+       "false_negative_rate": 0.196429,
+       "mean_confidence_tp": 0.659831
+      },
+      "patches": {
+       "tp": 126,
+       "fp": 29,
+       "fn": 9,
+       "precision": 0.812903,
+       "recall": 0.933333,
+       "f1": 0.868966,
+       "false_negative_rate": 0.066667,
+       "mean_confidence_tp": 0.683733
+      },
+      "pitted_surface": {
+       "tp": 77,
+       "fp": 10,
+       "fn": 13,
+       "precision": 0.885057,
+       "recall": 0.855556,
+       "f1": 0.870056,
+       "false_negative_rate": 0.144444,
+       "mean_confidence_tp": 0.69041
+      },
+      "rolled-in_scale": {
+       "tp": 62,
+       "fp": 46,
+       "fn": 43,
+       "precision": 0.574074,
+       "recall": 0.590476,
+       "f1": 0.58216,
+       "false_negative_rate": 0.409524,
+       "mean_confidence_tp": 0.449007
+      },
+      "scratches": {
+       "tp": 66,
+       "fp": 16,
+       "fn": 7,
+       "precision": 0.804878,
+       "recall": 0.90411,
+       "f1": 0.851613,
+       "false_negative_rate": 0.09589,
+       "mean_confidence_tp": 0.67943
+      }
+     },
+     "per_class_map50_95": {
+      "crazing": 0.119833,
+      "inclusion": 0.479092,
+      "patches": 0.626401,
+      "pitted_surface": 0.560754,
+      "rolled-in_scale": 0.260394,
+      "scratches": 0.410187
+     }
+    },
+    "validation": {
+     "precision": 0.740157,
+     "recall": 0.755627,
+     "f2": 0.752481,
+     "split": "validation",
+     "image_count": 271
+    },
+    "training": {
+     "dataset": "NEU-DET (Colab T4)",
+     "epochs": 20,
+     "input_size": 256,
+     "pretrained": true
+    },
+    "evaluation": {
+     "test_metrics_path": "results\\evaluation\\yolov11s_baseline_test\\yolov11s_baseline_test_metrics.json",
+     "calibration_path": "results\\evaluation\\yolov11s_baseline\\yolov11s_baseline_calibration.json"
+    },
+    "registered_at": "2026-12-11T09:56:01.109664+00:00",
+    "status": "available",
+    "is_champion": false,
+    "is_active": false,
+    "sha256": "e985d1b9434903089700e90460b16afd6b6e5f3b3f809a5cdf66040798984bf9",
+    "onnx_sha256": "781459d047bdcd58f0bc3fb5387ba6b3dffd8019b6f24ce31c3ecec2ee87484b",
+    "imgsz": 256,
+    "params_m": 9.41,
+    "latency": {
+     "p50_ms": null,
+     "p95_ms": null,
+     "fps": null,
+     "source": null
+    },
+    "available": true,
+    "checkpoint_available": true,
+    "onnx_available": true
+   }
+  ],
+  "active_model": "yolov11m_baseline",
+  "champion": "yolov11m_baseline",
+  "generated_at": "2026-12-12T05:27:33.830044+00:00"
+ },
+ "/api/inspections/__first__": {
+  "id": "INS-20261212-16B2D2B5",
+  "created_at": "2026-12-12T04:55:53.523180+00:00",
+  "source_type": "sample",
+  "industry": "Steel manufacturing",
+  "product": null,
+  "production_batch": null,
+  "inspection_profile": "Steel surface \u00b7 default",
+  "original_filename": "crazing_103.jpg",
+  "image_path": "artifacts\\inspections\\INS-20261212-16B2D2B5_original.jpg",
+  "annotated_path": "artifacts\\inspections\\INS-20261212-16B2D2B5_annotated.jpg",
+  "image_width": 200,
+  "image_height": 200,
+  "decision": "MANUAL_REVIEW",
+  "severity": "high",
+  "requires_human_confirmation": true,
+  "reasons": [
+   "At least one detection is close to the operating threshold; the model is uncertain.",
+   "Uncertain detections require a human decision."
+  ],
+  "defects": [
+   {
+    "id": "det-001",
+    "class": "crazing",
+    "confidence": 0.19455,
+    "bbox": [
+     3.1,
+     97.7,
+     200.0,
+     186.7
+    ],
+    "severity": "high",
+    "uncertain": true,
+    "area_ratio": 0.437998
+   }
+  ],
+  "detections": [
+   {
+    "id": "det-001",
+    "class": "crazing",
+    "class_id": 0,
+    "confidence": 0.19455,
+    "x": 0.015722,
+    "y": 0.488603,
+    "width": 0.984278,
+    "height": 0.444994,
+    "bbox": [
+     3.1,
+     97.7,
+     200.0,
+     186.7
+    ],
+    "pixel_box": [
+     3.1,
+     97.7,
+     200.0,
+     186.7
+    ],
+    "severity": "high",
+    "area_ratio": 0.437998,
+    "uncertain": true
+   }
+  ],
+  "model_id": "yolov11m_baseline",
+  "model_name": "YOLO11 Medium",
+  "model_version": "1.0.0",
+  "confidence_threshold": 0.175,
+  "processing_ms": 141.42,
+  "inference_ms": 139.26,
+  "policy_version": "provisional-1.0",
+  "frame_index": null,
+  "video_path": null,
+  "video_summary": {},
+  "review_status": "COMPLETED",
+  "final_decision": "REJECT",
+  "reviewer": "QA engineer",
+  "review_notes": "Confirmed crazing with a certified visual standard.",
+  "reviewed_at": "2026-12-12T04:55:53.708998+00:00",
+  "image_url": "/inspection-media/INS-20261212-16B2D2B5_original.jpg",
+  "annotated_url": "/inspection-media/INS-20261212-16B2D2B5_annotated.jpg",
+  "video_url": null
+ }
+}

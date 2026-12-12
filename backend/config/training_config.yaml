@@ -1,0 +1,53 @@
+seed: 42
+deterministic: true
+device: cpu
+workers: 0
+cache: ram
+amp: false
+baseline:
+  epochs: 10
+  imgsz: 256
+  batch: 24
+  patience: 10
+  optimizer: AdamW
+  lr0: 0.001
+  lrf: 0.01
+  weight_decay: 0.0005
+  warmup_epochs: 3.0
+  cos_lr: true
+  close_mosaic: 5
+  save_period: 5
+  plots: true
+  val: true
+  augment:
+    hsv_h: 0.0
+    hsv_s: 0.0
+    hsv_v: 0.15
+    degrees: 3.0
+    translate: 0.05
+    scale: 0.20
+    shear: 0.0
+    perspective: 0.0
+    flipud: 0.0
+    fliplr: 0.5
+    mosaic: 0.20
+    mixup: 0.0
+    copy_paste: 0.0
+    erasing: 0.0
+experiments:
+  opt_320:
+    description: 'Champion architecture at 320 px input resolution'
+    epochs: 6
+    imgsz: 320
+    batch: 16
+    lr0: 0.001
+    patience: 6
+  opt_no_mosaic:
+    description: 'Champion architecture without mosaic, preserving whole-defect context'
+    epochs: 6
+    imgsz: 256
+    batch: 24
+    lr0: 0.001
+    patience: 6
+    augment:
+      mosaic: 0.0

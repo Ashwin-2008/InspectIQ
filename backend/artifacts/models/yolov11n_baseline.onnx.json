@@ -1,0 +1,34 @@
+{
+  "onnx_path": "C:\\Users\\ASHWIN\\Downloads\\PROJECTS\\InspectIQ\\backend\\artifacts\\models\\yolov11n_baseline.onnx",
+  "torch_path": "artifacts\\checkpoints\\yolov11n_baseline_best.pt",
+  "imgsz": 256,
+  "input_name": "images",
+  "input_shape": [
+    1,
+    3,
+    256,
+    256
+  ],
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "opsets": [
+    {
+      "domain": "",
+      "version": 12
+    }
+  ],
+  "onnx_size_mb": 9.944,
+  "onnx_sha256": "853aaf676665737bb757bc34e464c7f3e57dfe13fdc20972dbf4c757efa150d1",
+  "parity": {
+    "max_abs_diff": 0.000457763671875,
+    "mean_abs_diff": 1.0164180821448099e-05,
+    "max_relative_diff": 0.014394325204193592,
+    "allclose_atol_1e5": true,
+    "torch_detections": 0,
+    "onnx_detections": 0,
+    "detection_count_match": true
+  },
+  "reference_image": "data\\processed\\images\\val\\crazing_103.jpg",
+  "passed": true
+}

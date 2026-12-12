@@ -1,0 +1,14 @@
+enabled_export_formats:
+  - onnx
+onnx:
+  opset: 12
+  simplify: true
+  dynamic: false
+  imgsz: 320
+benchmark:
+  warmup: 10
+  repetitions: 50
+  device: cpu
+quantization:
+  int8: false
+  reason: 'INT8 requires a calibration set and accuracy validation; deferred until a deployment accelerator is selected.'

@@ -1,0 +1,871 @@
+{
+  "total_images": 1800,
+  "total_annotated_objects": 4189,
+  "image_counts_per_class": {
+    "crazing": 300,
+    "inclusion": 300,
+    "patches": 300,
+    "pitted_surface": 300,
+    "rolled-in_scale": 300,
+    "scratches": 300
+  },
+  "object_counts_per_class": {
+    "crazing": 689,
+    "patches": 881,
+    "inclusion": 1011,
+    "pitted_surface": 432,
+    "rolled-in_scale": 628,
+    "scratches": 548
+  },
+  "class_imbalance_max_min_ratio": 1.0,
+  "image_dimensions": {
+    "200x200": 1800
+  },
+  "image_modes": {
+    "RGB": 1800
+  },
+  "image_formats": {
+    "JPEG": 1800
+  },
+  "corrupted_images": [],
+  "objects_per_image_distribution": {
+    "1": 483,
+    "2": 673,
+    "4": 154,
+    "3": 390,
+    "5": 59,
+    "6": 22,
+    "7": 9,
+    "9": 4,
+    "8": 6
+  },
+  "box_area_fraction_pct_quantiles": {
+    "p05": 1.6650000000000003,
+    "p50": 11.7875,
+    "p95": 56.96999999999997
+  },
+  "per_class": {
+    "crazing": {
+      "images": 300,
+      "objects": 689,
+      "box_area_pct_mean": 23.09,
+      "box_area_pct_median": 21.14,
+      "box_area_pct_min": 5.6,
+      "box_area_pct_max": 91.68,
+      "small_boxes_lt_1pct": 0
+    },
+    "inclusion": {
+      "images": 300,
+      "objects": 1011,
+      "box_area_pct_mean": 7.053,
+      "box_area_pct_median": 4.07,
+      "box_area_pct_min": 0.605,
+      "box_area_pct_max": 49.725,
+      "small_boxes_lt_1pct": 47
+    },
+    "patches": {
+      "images": 300,
+      "objects": 881,
+      "box_area_pct_mean": 12.819,
+      "box_area_pct_median": 9.283,
+      "box_area_pct_min": 0.975,
+      "box_area_pct_max": 66.025,
+      "small_boxes_lt_1pct": 1
+    },
+    "pitted_surface": {
+      "images": 300,
+      "objects": 432,
+      "box_area_pct_mean": 56.747,
+      "box_area_pct_median": 55.48,
+      "box_area_pct_min": 2.08,
+      "box_area_pct_max": 99.002,
+      "small_boxes_lt_1pct": 0
+    },
+    "rolled-in_scale": {
+      "images": 300,
+      "objects": 628,
+      "box_area_pct_mean": 14.706,
+      "box_area_pct_median": 12.301,
+      "box_area_pct_min": 1.32,
+      "box_area_pct_max": 58.9,
+      "small_boxes_lt_1pct": 0
+    },
+    "scratches": {
+      "images": 300,
+      "objects": 548,
+      "box_area_pct_mean": 9.155,
+      "box_area_pct_median": 7.471,
+      "box_area_pct_min": 0.27,
+      "box_area_pct_max": 45.76,
+      "small_boxes_lt_1pct": 2
+    }
+  },
+  "duplicate_groups": [
+    {
+      "group_id": 1,
+      "size": 210,
+      "class_names": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled-in_scale",
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_10.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_102.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_104.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_110.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_116.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_121.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_123.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_125.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_140.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_142.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\crazing\\crazing_251.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\crazing\\crazing_276.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_28.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_29.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_34.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_37.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_38.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_39.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_43.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_44.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_45.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_56.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_57.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_59.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_60.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_63.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_64.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_68.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_80.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_82.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_85.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_87.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_94.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_99.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_1.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_129.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_138.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_139.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_143.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_144.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_168.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_179.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_190.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_192.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_194.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_2.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_20.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_203.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_227.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_229.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_23.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_230.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_231.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_232.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_233.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_236.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_237.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_238.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_239.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_24.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_241.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_242.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_243.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_244.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_245.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_246.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_247.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_248.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_249.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_250.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_251.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_252.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_253.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_254.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_255.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_256.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_257.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_270.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_271.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_274.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_285.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_286.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_289.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_296.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_297.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_3.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_39.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_41.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_61.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_73.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_74.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_75.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_76.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_77.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_78.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_80.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_82.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_172.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_176.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_190.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_106.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_107.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_112.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_117.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_118.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_126.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_127.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_128.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_129.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_13.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_137.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_139.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_142.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_145.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_149.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_150.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_151.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_152.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_153.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_154.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_159.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_160.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_168.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_194.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_195.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_198.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_199.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_200.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_21.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_213.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_215.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_217.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_218.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_219.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_22.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_221.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_222.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_223.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_224.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_227.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_229.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_235.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_246.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_251.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_252.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_256.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_257.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_265.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_28.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_280.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_282.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_285.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_286.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_29.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_297.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_298.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_299.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_300.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_35.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_36.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_42.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_54.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_58.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_62.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_63.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_74.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_81.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_82.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_88.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_97.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_99.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_109.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_103.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_115.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_129.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_167.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_173.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_20.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_21.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_22.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_228.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_24.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_26.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\scratches\\scratches_262.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\scratches\\scratches_263.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\scratches\\scratches_276.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_28.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_31.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_33.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_36.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_39.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_41.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_43.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_44.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_47.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_49.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_50.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_58.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_63.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_64.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_69.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_74.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_75.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_84.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_85.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_86.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_87.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_88.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_89.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_91.jpg"
+      ]
+    },
+    {
+      "group_id": 71,
+      "size": 3,
+      "class_names": [
+        "crazing"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_171.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_223.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_73.jpg"
+      ]
+    },
+    {
+      "group_id": 81,
+      "size": 5,
+      "class_names": [
+        "crazing",
+        "pitted_surface",
+        "rolled-in_scale"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_180.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_60.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_58.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_78.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_99.jpg"
+      ]
+    },
+    {
+      "group_id": 85,
+      "size": 2,
+      "class_names": [
+        "crazing"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_184.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\crazing\\crazing_284.jpg"
+      ]
+    },
+    {
+      "group_id": 97,
+      "size": 2,
+      "class_names": [
+        "crazing"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_195.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_218.jpg"
+      ]
+    },
+    {
+      "group_id": 108,
+      "size": 3,
+      "class_names": [
+        "crazing",
+        "inclusion",
+        "patches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_204.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_258.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_145.jpg"
+      ]
+    },
+    {
+      "group_id": 115,
+      "size": 3,
+      "class_names": [
+        "crazing",
+        "inclusion"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_210.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_211.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_30.jpg"
+      ]
+    },
+    {
+      "group_id": 121,
+      "size": 14,
+      "class_names": [
+        "crazing",
+        "pitted_surface",
+        "rolled-in_scale"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_217.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_17.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_101.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_139.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_147.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_2.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_34.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_63.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_69.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_74.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_76.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_77.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_81.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_82.jpg"
+      ]
+    },
+    {
+      "group_id": 139,
+      "size": 6,
+      "class_names": [
+        "crazing",
+        "inclusion",
+        "pitted_surface"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_235.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_8.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_214.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_52.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_54.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_94.jpg"
+      ]
+    },
+    {
+      "group_id": 168,
+      "size": 7,
+      "class_names": [
+        "crazing",
+        "inclusion",
+        "patches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\crazing\\crazing_262.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\crazing\\crazing_269.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_3.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\crazing\\crazing_90.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_215.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_29.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_97.jpg"
+      ]
+    },
+    {
+      "group_id": 179,
+      "size": 4,
+      "class_names": [
+        "crazing",
+        "inclusion",
+        "pitted_surface"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\crazing\\crazing_273.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_281.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_232.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_91.jpg"
+      ]
+    },
+    {
+      "group_id": 188,
+      "size": 2,
+      "class_names": [
+        "crazing",
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\crazing\\crazing_283.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_117.jpg"
+      ]
+    },
+    {
+      "group_id": 261,
+      "size": 2,
+      "class_names": [
+        "inclusion",
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_102.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\scratches\\scratches_288.jpg"
+      ]
+    },
+    {
+      "group_id": 342,
+      "size": 7,
+      "class_names": [
+        "inclusion",
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_182.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_240.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_106.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_62.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_76.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_80.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_98.jpg"
+      ]
+    },
+    {
+      "group_id": 348,
+      "size": 2,
+      "class_names": [
+        "inclusion"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_188.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_210.jpg"
+      ]
+    },
+    {
+      "group_id": 370,
+      "size": 8,
+      "class_names": [
+        "inclusion",
+        "pitted_surface",
+        "rolled-in_scale"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_213.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_18.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_4.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_5.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_6.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_68.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_8.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_33.jpg"
+      ]
+    },
+    {
+      "group_id": 397,
+      "size": 2,
+      "class_names": [
+        "inclusion"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_268.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_269.jpg"
+      ]
+    },
+    {
+      "group_id": 410,
+      "size": 2,
+      "class_names": [
+        "inclusion"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_284.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_64.jpg"
+      ]
+    },
+    {
+      "group_id": 412,
+      "size": 2,
+      "class_names": [
+        "inclusion"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_288.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_290.jpg"
+      ]
+    },
+    {
+      "group_id": 414,
+      "size": 2,
+      "class_names": [
+        "inclusion",
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\inclusion\\inclusion_291.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_70.jpg"
+      ]
+    },
+    {
+      "group_id": 457,
+      "size": 7,
+      "class_names": [
+        "inclusion",
+        "rolled-in_scale",
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_69.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_148.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_111.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_113.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_118.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_133.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_146.jpg"
+      ]
+    },
+    {
+      "group_id": 461,
+      "size": 2,
+      "class_names": [
+        "inclusion",
+        "pitted_surface"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\inclusion\\inclusion_72.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_212.jpg"
+      ]
+    },
+    {
+      "group_id": 486,
+      "size": 2,
+      "class_names": [
+        "patches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_101.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_105.jpg"
+      ]
+    },
+    {
+      "group_id": 517,
+      "size": 2,
+      "class_names": [
+        "patches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_130.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_132.jpg"
+      ]
+    },
+    {
+      "group_id": 558,
+      "size": 2,
+      "class_names": [
+        "patches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_17.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_19.jpg"
+      ]
+    },
+    {
+      "group_id": 609,
+      "size": 2,
+      "class_names": [
+        "patches",
+        "pitted_surface"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_219.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_92.jpg"
+      ]
+    },
+    {
+      "group_id": 757,
+      "size": 2,
+      "class_names": [
+        "patches",
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\patches\\patches_83.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_150.jpg"
+      ]
+    },
+    {
+      "group_id": 784,
+      "size": 2,
+      "class_names": [
+        "pitted_surface"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_11.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_61.jpg"
+      ]
+    },
+    {
+      "group_id": 830,
+      "size": 2,
+      "class_names": [
+        "pitted_surface"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_171.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\validation\\images\\pitted_surface\\pitted_surface_292.jpg"
+      ]
+    },
+    {
+      "group_id": 957,
+      "size": 2,
+      "class_names": [
+        "pitted_surface",
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\pitted_surface\\pitted_surface_56.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_199.jpg"
+      ]
+    },
+    {
+      "group_id": 1006,
+      "size": 2,
+      "class_names": [
+        "rolled-in_scale"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_117.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\rolled-in_scale\\rolled-in_scale_94.jpg"
+      ]
+    },
+    {
+      "group_id": 1283,
+      "size": 3,
+      "class_names": [
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_116.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_119.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_120.jpg"
+      ]
+    },
+    {
+      "group_id": 1299,
+      "size": 2,
+      "class_names": [
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_136.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_165.jpg"
+      ]
+    },
+    {
+      "group_id": 1340,
+      "size": 2,
+      "class_names": [
+        "scratches"
+      ],
+      "members": [
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_178.jpg",
+        "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\NEU-DET\\train\\images\\scratches\\scratches_185.jpg"
+      ]
+    }
+  ],
+  "duplicate_image_count": 322,
+  "annotation_audit": {
+    "invalid_annotations": [],
+    "per_original_split": {
+      "train": {
+        "images": 1440,
+        "annotations": 1439,
+        "missing_annotations": [
+          "crazing_240"
+        ],
+        "orphan_annotations": []
+      },
+      "validation": {
+        "images": 360,
+        "annotations": 361,
+        "missing_annotations": [],
+        "orphan_annotations": [
+          "crazing_240"
+        ]
+      }
+    }
+  },
+  "top_level_folders": [
+    "GC10",
+    "Kolektor",
+    "NEU-DET"
+  ],
+  "other_datasets": {
+    "GC10": {
+      "path": "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\GC10",
+      "content": "Steel strip surface defects, YOLO-format boxes",
+      "annotation_format": "YOLO TXT",
+      "classes": [
+        "10_yaozhed",
+        "1_chongkong",
+        "2_hanfeng",
+        "3_yueyawan",
+        "4_shuiban",
+        "5_youban",
+        "6_siban",
+        "7_yiwu",
+        "8_yahen",
+        "9_zhehen"
+      ],
+      "splits": {
+        "train": {
+          "images": 2065,
+          "labels": 2065
+        },
+        "test": {
+          "images": 229,
+          "labels": 229
+        }
+      },
+      "label_object_counts": {
+        "3": 265,
+        "9": 74,
+        "6": 884,
+        "4": 354,
+        "2": 513,
+        "7": 347,
+        "5": 569,
+        "8": 85,
+        "1": 329,
+        "0": 144
+      },
+      "data_yaml_val_entry": "../valid/images",
+      "val_folder_present": false,
+      "usable_for_inspectiq_primary": false,
+      "reason": "Different 10-class GC10 steel dataset; outside the NEU-DET scope."
+    },
+    "Kolektor": {
+      "path": "C:\\Users\\ASHWIN\\Downloads\\Dataset\\NEU\\Kolektor",
+      "content": "KolektorSDD surface-crack images plus GT masks",
+      "annotation_format": "segmentation mask PNG",
+      "splits": {
+        "train": {
+          "images": 2333,
+          "segmentation_masks": 2331
+        },
+        "test": {
+          "images": 1004,
+          "segmentation_masks": 1004
+        }
+      },
+      "usable_for_inspectiq_primary": false,
+      "reason": "Segmentation dataset with defective images/masks but no verified normal-only reference split; unsuitable for the required supervised NEU-DET 6-class detector and not used for unsupervised PatchCore training."
+    }
+  },
+  "dataset_identity": "NEU Surface Defect Database (NEU-DET), 6-class steel surface defects",
+  "original_layout": {
+    "train": {
+      "images": 1440,
+      "annotations": 1439
+    },
+    "validation": {
+      "images": 360,
+      "annotations": 361
+    },
+    "test": {
+      "images": 0,
+      "annotations": 0
+    }
+  },
+  "original_alignment_note": "crazing_240.jpg is in train/images while its XML is in validation/annotations; paired by unique stem across pooled splits without editing original files.",
+  "split_policy": "Original train+validation pooled; group-aware stratified 70/15/15 train/val/test. No original test split existed.",
+  "anomaly_detection_decision": "Deferred: no normal-only reference image set is available for PatchCore/EfficientAD training.",
+  "segmentation_decision": "Deferred for NEU-DET (boxes, not masks). Kolektor masks are a different dataset and were not merged."
+}

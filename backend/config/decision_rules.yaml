@@ -1,0 +1,23 @@
+# Provisional inspection policy. These are NOT certified manufacturing standards.
+# A quality engineer must review and sign off these thresholds per product line.
+version: "provisional-1.0"
+review_required: true
+defect_severity:
+  crazing: medium
+  inclusion: medium
+  patches: low
+  pitted_surface: medium
+  rolled-in_scale: high
+  scratches: medium
+rules:
+  # A detection whose confidence is within this margin above the operating
+  # threshold is treated as model uncertainty, not as a severity signal.
+  uncertainty_margin: 0.05
+  high_severity_decision: REJECT
+  medium_severity_decision: MANUAL_REVIEW
+  low_severity_decision: PASS
+  no_detection_decision: PASS
+  reject_requires_human_confirmation: true
+  # Optional escalation based on relative box area. Area is a geometry signal,
+  # never a substitute for confidence.
+  escalate_medium_to_high_area_ratio: 0.30

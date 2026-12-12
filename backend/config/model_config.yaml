@@ -1,0 +1,25 @@
+project: InspectIQ-Model-Training
+family: YOLO11
+framework: ultralytics
+default_imgsz: 320
+source_dataset: NEU-DET
+models:
+  nano:
+    id: yolov11n
+    weights: yolo11n.pt
+    role: maximum speed / edge baseline
+  small:
+    id: yolov11s
+    weights: yolo11s.pt
+    role: accuracy-speed balance
+  medium:
+    id: yolov11m
+    weights: yolo11m.pt
+    role: higher-capacity comparison
+class_names:
+  0: crazing
+  1: inclusion
+  2: patches
+  3: pitted_surface
+  4: rolled-in_scale
+  5: scratches

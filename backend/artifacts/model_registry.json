@@ -1,0 +1,98 @@
+{
+  "models": [
+    {
+      "model_id": "inspectiq-steel-nano-v1.0.0",
+      "experiment": "yolov11n_baseline",
+      "model_key": "nano",
+      "architecture": "yolov11n",
+      "model_family": "YOLO11",
+      "pretrained_checkpoint": "yolo11n.pt",
+      "status": "completed",
+      "started": "2026-12-10T07:19:57.982587+00:00",
+      "finished": "2026-12-10T09:07:24.304743+00:00",
+      "training_duration_sec": 6460.81,
+      "epochs_requested": 10,
+      "epochs_completed": 10,
+      "best_epoch": 10,
+      "imgsz": 256,
+      "batch": 24,
+      "optimizer": "AdamW",
+      "lr0": 0.001,
+      "seed": 42,
+      "device": "cpu",
+      "dataset_version": "NEU-DET-processed-v1.0.0",
+      "augmentation": {
+        "hsv_h": 0.0,
+        "hsv_s": 0.0,
+        "hsv_v": 0.15,
+        "degrees": 3.0,
+        "translate": 0.05,
+        "scale": 0.2,
+        "shear": 0.0,
+        "perspective": 0.0,
+        "flipud": 0.0,
+        "fliplr": 0.5,
+        "mosaic": 0.2,
+        "mixup": 0.0,
+        "copy_paste": 0.0,
+        "erasing": 0.0
+      },
+      "val_metrics": {
+        "metrics/precision(B)": 0.64468,
+        "metrics/recall(B)": 0.67524,
+        "metrics/mAP50(B)": 0.71436,
+        "metrics/mAP50-95(B)": 0.38504,
+        "train/box_loss": 1.35192,
+        "train/cls_loss": 1.29819,
+        "train/dfl_loss": 1.41136,
+        "f1": 0.6596062234074792
+      },
+      "checkpoint": "C:\\Users\\ASHWIN\\Downloads\\PROJECTS\\InspectIQ\\artifacts\\checkpoints\\yolov11n_baseline_best.pt",
+      "last_checkpoint": "C:\\Users\\ASHWIN\\Downloads\\PROJECTS\\InspectIQ\\experiments\\yolov11n_baseline\\weights\\last.pt",
+      "checkpoint_mb": 5.172,
+      "checkpoint_sha256": "cdc3c11a887c573c7a9893172679d330bd8f6f4016cac78668049b8da1504e50",
+      "architecture_summary": {
+        "layers": 319,
+        "parameters": 2591010,
+        "gradients": 0,
+        "task": "detect",
+        "class_names": {
+          "0": "crazing",
+          "1": "inclusion",
+          "2": "patches",
+          "3": "pitted_surface",
+          "4": "rolled-in_scale",
+          "5": "scratches"
+        }
+      },
+      "hardware": {
+        "platform": "Windows-10-10.0.26300-SP0",
+        "machine": "AMD64",
+        "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+        "logical_cpus": 8,
+        "physical_cpus": 4,
+        "ram_gb": 15.34,
+        "python": "3.11.6 (tags/v3.11.6:8b6ee5b, Oct  2 2023, 14:57:12) [MSC v.1935 64 bit (AMD64)]",
+        "python_executable": "C:\\Users\\ASHWIN\\Downloads\\PROJECTS\\InspectIQ\\.venv2\\Scripts\\python.exe",
+        "disk_free_gb": 140.17,
+        "gpu": [],
+        "torch": "2.5.1+cpu",
+        "torchvision": "0.20.1+cpu",
+        "ultralytics": "8.3.203",
+        "onnxruntime": "1.23.2",
+        "cpu_model": "AMD Ryzen 3 5300U with Radeon Graphics",
+        "cuda_available": false,
+        "cuda_version": null,
+        "mps_available": false,
+        "onnxruntime_providers": [
+          "AzureExecutionProvider",
+          "CPUExecutionProvider"
+        ]
+      },
+      "size_bytes": 5422803,
+      "sha256": "cdc3c11a887c573c7a9893172679d330bd8f6f4016cac78668049b8da1504e50",
+      "registered_at": "2026-12-10T09:07:24.809035+00:00"
+    }
+  ],
+  "updated_at": "2026-12-10T09:07:24.809035+00:00"
+}
